@@ -33,9 +33,17 @@
 *.lib
 
 # Executables
+build/
 *.exe
 *.out
 *.app
 
 # debug information files
 *.dwo
+
+#VSCode Specific
+.clang-format
+.clang-tidy
+.editorconfig
+.gitattributes
+.vscode/
